@@ -4,7 +4,7 @@ Páginas estáticas (HTML y CSS, sin JavaScript ni recursos externos) con las po
 
 - **Responsable:** David Sanchez Arroyo
 - **Contacto:** dsanchezarroyo@gmail.com
-- **Última actualización:** 28 de diciembre de 2026
+- **Última actualización:** 29 de diciembre de 2026
 
 El índice raíz estará disponible en `https://dsanchezarroyo.github.io/privacy-policies/`.
 
@@ -16,6 +16,7 @@ Las URLs de ejemplo usan el usuario de GitHub `dsanchezarroyo`.
 | --- | --- | --- | --- |
 | Guaguas | `guaguas` | `858163909` | `https://dsanchezarroyo.github.io/privacy-policies/guaguas/` |
 | Guaguas Global (en App Store: «Guaguas Gran Canaria») | `guaguas-global` | — | `https://dsanchezarroyo.github.io/privacy-policies/guaguas-global/` |
+| Guaguas Tenerife | `guaguas-tenerife` | — | `https://dsanchezarroyo.github.io/privacy-policies/guaguas-tenerife/` |
 | Medical Calculator App (no publicada / en pruebas) | `medical-calculator-app` | — | `https://dsanchezarroyo.github.io/privacy-policies/medical-calculator-app/` |
 | Medical Calculator App (en App Store: «Calculadora Medica App») | `medical-calculator-app-1515987731` | `1515987731` | `https://dsanchezarroyo.github.io/privacy-policies/medical-calculator-app-1515987731/` |
 | Memes Generator Funny | `memes-generator-funny` | `1508570553` | `https://dsanchezarroyo.github.io/privacy-policies/memes-generator-funny/` |
@@ -33,10 +34,11 @@ Las URLs de ejemplo usan el usuario de GitHub `dsanchezarroyo`.
 
 ## Notas de mantenimiento
 
-- **Cambiar responsable o correo:** reemplaza globalmente `David Sanchez Arroyo` y/o `dsanchezarroyo@gmail.com` en `index.html`, `README.md` y los diez `*/index.html`. Revisa también las etiquetas `title` y el pie de página.
-- **Apps sin ID de App Store:** `guaguas-global` está pendiente de publicación; `medical-calculator-app`, `prueba` y `what-am-i-test` están redactadas como apps no publicadas o en pruebas.
+- **Cambiar responsable o correo:** reemplaza globalmente `David Sanchez Arroyo` y/o `dsanchezarroyo@gmail.com` en `index.html`, `README.md` y los once `*/index.html`. Revisa también las etiquetas `title` y el pie de página.
+- **Apps sin ID de App Store:** `guaguas-global` y `guaguas-tenerife` están pendientes de publicación; `medical-calculator-app`, `prueba` y `what-am-i-test` están redactadas como apps no publicadas o en pruebas.
 - **Guaguas Global:** app nueva e independiente de Guaguas (nombre comercial en App Store: «Guaguas Gran Canaria»). Usa su propio servicio de datos (`app.guaguasglobal.com`) y no ofrece consulta de saldo ni avisos del servicio; sí ofrece favoritos, paradas cercanas, llegadas, mapa del recorrido, publicidad (AdMob/UMP) y compras de apoyo (propina y quitar publicidad). Cuando se publique, añade su App Store ID en `index.html`, `README.md` y `guaguas-global/index.html`.
+- **Guaguas Tenerife:** app nueva e independiente de Guaguas y Guaguas Global, pendiente de publicación. Usa los servicios públicos de datos abiertos de TITSA (enlazados a su portal de transparencia) y no ofrece consulta de saldo ni avisos del servicio; sí ofrece favoritos, paradas cercanas, llegadas, mapa del recorrido, publicidad (AdMob/UMP/ATT) y compras de apoyo (propina y quitar publicidad). Cuando se publique, añade su App Store ID en `index.html`, `README.md` y `guaguas-tenerife/index.html`.
 - **MZCoach Football:** está redactada con información pública mínima. Antes de publicar, revisa si la app usa cuentas, servicios en la nube, analítica u otros tratamientos y actualiza las secciones 2, 5, 6 y 7 si procede.
 - **Si una app no muestra anuncios:** elimina la sección 3 (Publicidad y consentimiento) de su página y las referencias a AdMob o anuncios del resto de secciones.
 - **Revisión legal:** estas políticas son borradores y conviene que un profesional las revise antes de publicarlas.
-- Las páginas no usan JavaScript ni cargan recursos externos; solo incluyen enlaces a las políticas de Google y a la Agencia Española de Protección de Datos.
+- Las páginas no usan JavaScript ni cargan recursos externos; solo incluyen enlaces a las políticas de Google y Apple, al portal de datos abiertos de TITSA y a la Agencia Española de Protección de Datos.
